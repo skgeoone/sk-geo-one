@@ -1,0 +1,36 @@
+@import "../styles/tokens.css";
+
+.placeholder-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--nav-height) + 5rem) 1.5rem 6rem;
+  background: var(--bg-deep);
+  text-align: center;
+}
+
+.placeholder-page__inner {
+  max-width: 560px;
+}
+
+.placeholder-page__inner .eyebrow {
+  color: var(--accent-amber);
+}
+
+.placeholder-page p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
+
+.placeholder-page__back {
+  display: inline-block;
+  margin-top: 1.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent-sky);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(95, 184, 219, 0.4);
+  padding-bottom: 2px;
+}

@@ -1,0 +1,85 @@
+/*
+  SK GEO ONE â€” Design Tokens
+  ---------------------------------
+  Palette is a true near-black base (not navy) with a survey-flag amber
+  for action/accent, and a clear-sky blue for data/technical highlights.
+
+  Fonts:
+  - Space Grotesk (display)  -> technical, geometric, "surveying instrument" feel
+  - Inter (body)             -> clean, highly legible for long-form copy
+  - JetBrains Mono (data)    -> coordinates, labels, eyebrows â€” reads like GIS metadata
+
+  Add these to index.html <head> for best performance:
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Colors */
+  --bg-deep: #080808;      /* primary background â€” true near-black */
+  --bg-surface: #121212;   /* section surfaces, cards */
+  --bg-surface-2: #1a1a1a; /* card back / hover surfaces */
+  --accent-amber: #e8a33d; /* survey-flag amber â€” primary accent / CTA */
+  --accent-amber-dim: #c98a2c;
+  --accent-sky: #5fb8db;   /* aerial sky blue â€” secondary accent / data */
+  --text-light: #f4f1e8;   /* sand/paper â€” primary text on dark */
+  --text-muted: #9a9a9a;   /* neutral grey text on dark */
+  --text-dark: #0a0a0a;    /* text on light/amber surfaces */
+  --line: rgba(244, 241, 232, 0.1);
+
+  /* Type */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Layout */
+  --max-width: 1200px;
+  --radius: 6px;
+  --nav-height: 76px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-deep);
+  color: var(--text-light);
+  font-family: var(--font-body);
+}
+
+/* Shared structural device: a contour-line (topographic map) texture.
+   Used sparingly as a background layer â€” ties every section back to
+   the subject (elevation/topographic survey data) instead of being
+   decorative noise. */
+.contour-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cg fill='none' stroke='%23F4F1E8' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M0 80 C 80 40, 160 120, 240 80 S 400 40, 400 80'/%3E%3Cpath d='M0 160 C 80 120, 160 200, 240 160 S 400 120, 400 160'/%3E%3Cpath d='M0 240 C 80 200, 160 280, 240 240 S 400 200, 400 240'/%3E%3Cpath d='M0 320 C 80 280, 160 360, 240 320 S 400 280, 400 320'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 400px 400px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-sky);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  line-height: 1.15;
+  margin: 0.4rem 0 1.2rem;
+  color: var(--text-light);
+}
+
+a {
+  color: inherit;
+}
