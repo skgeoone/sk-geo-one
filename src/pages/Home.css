@@ -193,7 +193,9 @@
   transform-style: preserve-3d;
 }
 
-.service-card.is-flipped .service-card__inner {
+.service-card.is-flipped .service-card__inner,
+.service-card:hover .service-card__inner,
+.service-card:focus-visible .service-card__inner {
   transform: rotateY(180deg);
 }
 

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
 
@@ -56,12 +56,6 @@ const SERVICES = [
 ];
 
 export default function Home() {
-  const [flipped, setFlipped] = useState({});
-
-  const toggleFlip = (id) => {
-    setFlipped((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
-
   return (
     <main className="home">
       {/* ============ HERO ============ */}
@@ -124,12 +118,8 @@ export default function Home() {
             <button
               type="button"
               key={service.id}
-              className={`service-card ${flipped[service.id] ? "is-flipped" : ""}`}
-              onClick={() => toggleFlip(service.id)}
-              aria-pressed={!!flipped[service.id]}
-              aria-label={`${service.title} — tap to ${
-                flipped[service.id] ? "hide" : "show"
-              } details`}
+              className="service-card"
+              aria-label={`${service.title} — ${service.summary}`}
             >
               <div className="service-card__inner">
                 <div
