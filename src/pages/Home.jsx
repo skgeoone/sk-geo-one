@@ -20,7 +20,7 @@ import "./Home.css";
 import heroVideo from "../assets/homepage/hero-video.mp4";
 import heroVideo2 from "../assets/homepage/hero-video2.mp4";
 import droneSurveyImg from "../assets/homepage/drone-survey.PNG";
-import inspectionImg from "../assets/homepage/inspection1.jpeg";
+import inspectionImg from "../assets/homepage/Inspection1.jpeg";
 import aerialImg from "../assets/homepage/aerial-photography1.jpeg";
 import dgpsImg from "../assets/homepage/dgps.jpeg";
 
