@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
 
@@ -6,6 +6,9 @@ import "./Home.css";
   Expected assets in: src/assets/homepage/
   ------------------------------------------------
   hero-video.mp4        -> looping background video for the hero section
+  hero-video2.mp4        -> second hero video — a dot switcher below the
+                             hero lets visitors flip between the two; this
+                             one shows no "SK GEO ONE" text overlay
   drone-survey.jpg      -> Drone Survey service card image
   inspection.jpg        -> Inspection service card image
   aerial-photography.jpg-> Aerial Photography service card image
@@ -15,10 +18,16 @@ import "./Home.css";
   below to match whatever you've already placed in that folder.
 */
 import heroVideo from "../assets/homepage/hero-video.mp4";
+import heroVideo2 from "../assets/homepage/hero-video2.mp4";
 import droneSurveyImg from "../assets/homepage/drone-survey.PNG";
-import inspectionImg from "../assets/homepage/inspection.jpeg";
-import aerialImg from "../assets/homepage/aerial-photography.png";
+import inspectionImg from "../assets/homepage/inspection1.jpeg";
+import aerialImg from "../assets/homepage/aerial-photography1.jpeg";
 import dgpsImg from "../assets/homepage/dgps.jpeg";
+
+const HERO_VIDEOS = [
+  { id: "hero-2", src: heroVideo2, showText: false, label: "Hero video 2" },
+  { id: "hero-1", src: heroVideo, showText: true, label: "Hero video 1" },
+];
 
 const SERVICES = [
   {
@@ -56,11 +65,14 @@ const SERVICES = [
 ];
 
 export default function Home() {
+  const [activeHero, setActiveHero] = useState(0);
+
   return (
     <main className="home">
       {/* ============ HERO ============ */}
       <section className="hero">
         <video
+          key={HERO_VIDEOS[activeHero].id}
           className="hero__video"
           autoPlay
           muted
@@ -68,16 +80,34 @@ export default function Home() {
           playsInline
           poster="/hero-poster.jpg"
         >
-          <source src={heroVideo} type="video/mp4" />
+          <source src={HERO_VIDEOS[activeHero].src} type="video/mp4" />
         </video>
         <div className="hero__overlay" />
-        <div className="hero__content">
-          <span className="eyebrow">
-            N11.6643&deg; E78.1460&deg; &mdash; SALEM, TAMIL NADU
-          </span>
-          <h1 className="hero__title">SK GEO ONE</h1>
-          <p className="hero__tagline">Drone &middot; GIS &middot; DGPS Survey</p>
+
+        {HERO_VIDEOS[activeHero].showText && (
+          <div className="hero__content">
+            <span className="eyebrow">
+              N11.6643&deg; E78.1460&deg; &mdash; SALEM, TAMIL NADU
+            </span>
+            <h1 className="hero__title">SK GEO ONE</h1>
+            <p className="hero__tagline">Drone &middot; GIS &middot; DGPS Survey</p>
+          </div>
+        )}
+
+        <div className="hero__dots" role="tablist" aria-label="Hero videos">
+          {HERO_VIDEOS.map((video, index) => (
+            <button
+              key={video.id}
+              type="button"
+              role="tab"
+              aria-selected={index === activeHero}
+              aria-label={video.label}
+              className={`hero__dot${index === activeHero ? " is-active" : ""}`}
+              onClick={() => setActiveHero(index)}
+            />
+          ))}
         </div>
+
         <a href="#about" className="hero__scroll" aria-label="Scroll to about section">
           <span className="hero__scroll-line" />
         </a>

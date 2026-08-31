@@ -5,24 +5,24 @@ import "./Services.css";
   Expected assets in: src/assets/services/
   See PUT_YOUR_FILES_HERE.txt in that folder for the full list and notes.
 */
-import droneSurveyImg from "../assets/services/service-drone-survey.png";
+import droneSurveyImg from "../assets/services/service-deliverables.jpeg";
 import dgpsImg from "../assets/services/service-dgps.jpeg";
-import topoImg from "../assets/services/service-topographic-mapping.jpeg";
-import constructionImg from "../assets/services/service-construction-monitoring.jpeg";
-import quarryImg from "../assets/services/service-quarry-mining.jpeg";
-import agricultureImg from "../assets/services/service-agriculture.jpeg";
-import gisImg from "../assets/services/service-gis-deliverables.jpeg";
-import inspectionImg from "../assets/services/project-4.jpeg";
+import topoImg from "../assets/services/service-topographic-mapping1.jpeg";
+import constructionImg from "../assets/services/service-construction-monitoring1.jpeg";
+import quarryImg from "../assets/services/service-quarry-mining1.jpeg";
+import agricultureImg from "../assets/services/service-agriculture1.jpeg";
+import gisImg from "../assets/services/service-forest.jpeg";
+import inspectionImg from "../assets/services/inspection2.jpeg";
 
 // Drawn from the company description — edit freely, no structural changes needed.
 const SERVICES = [
   {
-    id: "drone-survey",
+    id: "service-deliverables",
     number: "01",
-    title: "Drone Survey (PPK)",
+    title: "our service deliverables",
     image: droneSurveyImg,
     description:
-      "Advanced drone-based PPK surveying for land, construction, mining, agriculture, forestry and government projects — built for survey-grade positional accuracy on every flight.",
+      " Accurate, ready-to-use outputs including orthomosaics, DSM, DTM, DEM, contours, 3D models, point clouds, CAD drawings and GIS shapefiles.",
   },
   {
     id: "dgps",
@@ -65,12 +65,12 @@ const SERVICES = [
       "Farm and plantation mapping, plus forest boundary and encroachment monitoring — giving landowners a clear, current picture of their land.",
   },
   {
-    id: "gis-deliverables",
+    id: "forest-mapping",
     number: "07",
-    title: "GIS & CAD Deliverables",
+    title: "Forest monitoring & GIS Mapping",
     image: gisImg,
     description:
-      "Accurate, ready-to-use outputs including orthomosaics, DSM, DTM, DEM, contours, 3D models, point clouds, CAD drawings and GIS shapefiles.",
+      "GIS mapping and monitoring of forest boundaries, encroachments, and land use changes — providing actionable insights for conservation and management.",
   },
   {
     id: "Inspection",

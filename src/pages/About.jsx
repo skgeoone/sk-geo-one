@@ -43,9 +43,8 @@ const DIRECTORS = [
     image: kishoreImg,
     focalPosition: "center 15%",
     bio: [
-      "Founder & Geospatial Technology Director of SK GeoOne, with an M.Sc. in Geology and 4+ years of experience in Drone Survey, DGPS/GNSS Surveying, Photogrammetry and Geospatial Data Processing.",
-      "As a Licensed Medium Category Drone Pilot, I specialize in accurate surveying, drone mapping, 3D modelling, topographical and boundary surveys, and geospatial data analysis.",
-      "At SK GeoOne, I lead survey planning, field operations and data processing, delivering reliable, technology-driven geospatial solutions.",
+      "As the Founder & Technical Director of SK GeoOne, I specialize in DGPS/GNSS Surveying, Drone Mapping, Land Surveying and Photogrammetry.",
+      "With a background in Mechanical Engineering and over 2 years of industry experience, I focus on delivering accurate, reliable and technology-driven geospatial solutions for construction, infrastructure, mining and land development projects. "
     ],
   },
 ];

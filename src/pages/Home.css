@@ -71,6 +71,36 @@
   margin: 0.9rem 0 0;
 }
 
+.hero__dots {
+  position: absolute;
+  bottom: 5.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  gap: 0.7rem;
+}
+
+.hero__dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(244, 241, 232, 0.35);
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.hero__dot:hover {
+  background: var(--accent-amber-dim);
+}
+
+.hero__dot.is-active {
+  background: var(--accent-amber);
+  transform: scale(1.25);
+}
+
 .hero__scroll {
   position: absolute;
   bottom: 2.4rem;
