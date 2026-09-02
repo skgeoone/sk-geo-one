@@ -2,7 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>SK Geo One | Drone, GIS &amp; DGPS Survey in Salem, Tamil Nadu</title>
@@ -35,9 +39,10 @@
     />
     <meta property="og:url" content="https://skgeoone.com/" />
     <meta property="og:locale" content="en_IN" />
-    <!-- TODO: add an image at public/og-image.jpg (1200x630px) and
-         uncomment this so shared links show a preview image -->
-    <!-- <meta property="og:image" content="https://skgeoone.com/og-image.jpg" /> -->
+    <meta property="og:image" content="https://skgeoone.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image" content="https://skgeoone.com/og-image.jpg" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="SK Geo One | Drone, GIS &amp; DGPS Survey" />
@@ -86,7 +91,67 @@
     -->
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!--
+        Static fallback content — visible to search engine crawlers and
+        anyone browsing with JavaScript disabled, on first paint before
+        React mounts. React's render() call replaces everything inside
+        #root once it loads, so normal visitors never see this; it just
+        gives crawlers real HTML content instead of an empty div.
+      -->
+      <header>
+        <h1>SK Geo One — Drone, GIS &amp; DGPS Survey in Salem, Tamil Nadu</h1>
+        <nav>
+          <a href="#/">Home</a>
+          <a href="#/about">About</a>
+          <a href="#/services">Services</a>
+          <a href="#/clients">Clients</a>
+          <a href="#/contact">Contact</a>
+        </nav>
+      </header>
+      <main>
+        <h2>About SK Geo One</h2>
+        <p>
+          SK Geo One, based in Salem, Tamil Nadu, offers advanced
+          drone-based PPK surveying and mapping services for land,
+          construction, mining, agriculture, forestry, and government
+          projects. We deliver precise property boundary mapping,
+          topographic surveys, contour mapping, and area measurements,
+          along with construction progress monitoring, earthwork and
+          cut-fill analysis, and corridor mapping for roads, canals, and
+          railways.
+        </p>
+        <p>
+          Our services extend to quarry and mine monitoring, farm and
+          plantation mapping, and forest boundary and encroachment
+          monitoring. We provide accurate deliverables including
+          orthomosaics, DSM, DTM, DEM, contours, 3D models, point clouds,
+          CAD drawings, and GIS shapefiles. Trusted for precision, speed,
+          and reliable data across Tamil Nadu.
+        </p>
+
+        <h2>Our Services</h2>
+        <p>
+          Drone Survey (PPK), DGPS / GNSS Ground Control, Topographic
+          &amp; Contour Mapping, Construction Progress Monitoring, Quarry
+          &amp; Mine Monitoring, Agriculture &amp; Forestry Mapping, and
+          GIS &amp; CAD Deliverables.
+        </p>
+
+        <h2>Contact SK Geo One</h2>
+        <p>
+          Email:
+          <a href="mailto:skgeoone.survey@gmail.com">skgeoone.survey@gmail.com</a>
+          &middot; Phone: <a href="tel:+919025265522">+91 90252 65522</a>
+          &middot; Instagram:
+          <a href="https://instagram.com/sk_geoone__" target="_blank" rel="noreferrer">@sk_geoone__</a>
+        </p>
+        <p>
+          Address: Shop No. 5, Ganesh Complex, KMS Garden, Ramakrishna
+          Road Signal, Salem - 636016, Tamil Nadu, India.
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
