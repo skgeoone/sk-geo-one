@@ -9,13 +9,10 @@
   - Inter (body)             -> clean, highly legible for long-form copy
   - JetBrains Mono (data)    -> coordinates, labels, eyebrows â€” reads like GIS metadata
 
-  Add these to index.html <head> for best performance:
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  Fonts are loaded via <link> tags in index.html (not @import here) â€”
+  @import inside CSS blocks rendering while it fetches; <link> tags in
+  the HTML head let the browser start fetching in parallel immediately.
 */
-
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
   /* Colors */

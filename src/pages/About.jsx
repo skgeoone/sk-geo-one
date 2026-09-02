@@ -38,8 +38,8 @@ const DIRECTORS = [
   },
   {
     id: "kishore-kumar",
-    name: "Kishore Kumar",
-    title: "Founder & Geospatial Technology Director",
+    name: "Kishor Kumar",
+    title: "Founder & DGPS Surveying Director",
     image: kishoreImg,
     focalPosition: "center 15%",
     bio: [
