@@ -5,7 +5,7 @@ import "./About.css";
   Expected assets in: src/assets/about/
   See PUT_YOUR_FILES_HERE.txt in that folder for the full list and notes.
 */
-import logoImg from "../assets/about/LogoMain.png";
+import logoImg from "../assets/about/LogoMain2.jpeg";
 import showcaseVideo from "../assets/about/company-showcase.mp4";
 import showcaseVideo2 from "../assets/about/company-showcase2.mp4";
 import showcaseVideo3 from "../assets/about/company-showcase3.mp4";
